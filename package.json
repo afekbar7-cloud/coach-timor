@@ -1,0 +1,17 @@
+{
+  "name": "coach-timor",
+  "private": true,
+  "type": "module",
+  "description": "Coach Timor - personal management system for a tennis coach (static PWA + Supabase)",
+  "scripts": {
+    "serve": "node tools/serve.mjs 8080",
+    "serve:phone": "node tools/serve.mjs 8080 0.0.0.0",
+    "test:unit": "node --test \"tests/unit/*.test.mjs\"",
+    "test:e2e": "playwright test",
+    "test": "npm run test:unit && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "1.66.1"
+  }
+}
