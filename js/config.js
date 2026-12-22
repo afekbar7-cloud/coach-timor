@@ -3,6 +3,6 @@
 // NEVER put the service_role key here.
 // While these are empty, the app runs in demo mode with fake data saved only in this browser.
 export const CONFIG = {
-  SUPABASE_URL: '',
-  SUPABASE_ANON_KEY: '',
+  SUPABASE_URL: 'https://mjtkzfwcuommanwusxph.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_eHep0eZLUwftAnvF4K6ePA_kio6te3f',
 };
